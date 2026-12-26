@@ -1,0 +1,318 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f3f5f6;
+  color: #192533;
+  font:
+    14px system-ui,
+    sans-serif;
+}
+header,
+.row,
+nav,
+strong,
+footer,
+#load {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header {
+  background: #101c28;
+  color: white;
+  padding: 17px 4%;
+  gap: 26px;
+}
+strong {
+  font-size: 22px;
+  letter-spacing: -1px;
+}
+#load {
+  flex: 1;
+  max-width: 740px;
+  margin: auto;
+}
+input,
+textarea,
+button {
+  font: inherit;
+  border-radius: 8px;
+  padding: 10px 13px;
+  border: 1px solid #dbe1e6;
+  background: white;
+  color: inherit;
+  min-width: 0;
+}
+button {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+}
+button:hover {
+  border-color: #0a966c;
+  color: #097154;
+  background: #e0faf0;
+}
+button:disabled {
+  opacity: 0.55;
+}
+input {
+  width: 100%;
+}
+header input,
+#demo {
+  background: #21303e;
+  border-color: #3c4855;
+  color: white;
+}
+header input::placeholder {
+  color: #b3bfcb;
+}
+#load button {
+  background: #a1f4ce;
+  color: #11332a;
+  border: none;
+}
+main {
+  width: 92%;
+  max-width: 1660px;
+  margin: 30px auto;
+}
+.row {
+  justify-content: space-between;
+}
+small,
+footer,
+#label {
+  font: 11px monospace;
+  color: #617180;
+  letter-spacing: 0.4px;
+}
+h1 {
+  margin: 5px 0;
+  font-size: 29px;
+  letter-spacing: -1px;
+  overflow-wrap: anywhere;
+}
+nav {
+  margin: 16px 0;
+  overflow: auto;
+  gap: 3px;
+}
+nav button {
+  background: none;
+  border-color: transparent;
+  color: #536170;
+}
+.active,
+#ask button {
+  background: #162736;
+  color: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 18px;
+  align-items: start;
+}
+aside,
+section {
+  border: 1px solid #dde4e9;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px #13253604;
+}
+.bar,
+footer {
+  padding: 13px 17px;
+}
+.bar {
+  border-bottom: 1px solid #eee;
+}
+.bar input {
+  max-width: 380px;
+}
+#controls {
+  white-space: nowrap;
+}
+#controls button {
+  padding: 8px 11px;
+  margin-left: 4px;
+}
+#view {
+  height: 550px;
+  overflow: auto;
+}
+#view.graph {
+  background:
+    radial-gradient(#304254 0.9px, transparent 1px) 0 0/20px 20px,
+    #101c29;
+  overflow: hidden;
+}
+#map {
+  touch-action: none;
+  cursor: grab;
+  width: 100%;
+  height: 100%;
+}
+g[role] {
+  cursor: pointer;
+}
+g[role]:hover rect {
+  stroke: white;
+}
+footer {
+  flex-wrap: wrap;
+  line-height: 1.6;
+}
+aside > div,
+.content {
+  padding: 20px;
+}
+h3 {
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+p {
+  line-height: 1.55;
+  font-size: 13px;
+  color: #617180;
+}
+.ai {
+  border-top: 1px solid #e0e5eb;
+  background: #f8fbfa;
+}
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 76px;
+}
+#ask button {
+  width: 100%;
+  margin: 6px 0;
+}
+#suggest button,
+.chip {
+  padding: 6px 8px;
+  font-size: 12px;
+  margin: 3px 3px 0 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#answer,
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+#answer {
+  max-height: 450px;
+  overflow: auto;
+}
+.item {
+  display: block;
+  text-align: left;
+  width: 100%;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid #edf0f3;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.item small {
+  display: block;
+  margin-top: 6px;
+}
+pre {
+  background: #122131;
+  color: #c6f8e2;
+  padding: 20px;
+  border-radius: 10px;
+}
+#msg {
+  color: #986012;
+}
+a {
+  color: #14735d;
+}
+#inspect {
+  overflow-wrap: anywhere;
+}
+.line {
+  background: #315258;
+  display: block;
+}
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 100%;
+  }
+  header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  #load {
+    order: 3;
+    flex-basis: 100%;
+  }
+  #view {
+    height: 440px;
+  }
+  main {
+    margin: 18px auto;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  .bar {
+    padding: 10px;
+  }
+  nav button {
+    padding: 9px;
+  }
+}
+@media (max-width: 600px) {
+  .grid > * {
+    min-width: 0;
+  }
+  .row > div:first-child {
+    min-width: 0;
+  }
+  #load {
+    min-width: 0;
+  }
+  header {
+    gap: 6px;
+  }
+  strong {
+    gap: 6px;
+  }
+  .bar input {
+    font-size: 12px;
+    padding: 10px 5px;
+  }
+  .row {
+    gap: 6px;
+  }
+  #controls button {
+    padding: 8px;
+  }
+}
+@media (max-width: 600px) {
+  body {
+    overflow-x: clip;
+  }
+  main {
+    overflow-x: clip;
+  }
+  nav {
+    max-width: 100%;
+  }
+}
+html{overflow-x:hidden}

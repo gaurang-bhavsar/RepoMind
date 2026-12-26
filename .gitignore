@@ -1,0 +1,46 @@
+# Environment files, including templates
+.env*
+*.env
+*.env.*
+.direnv/
+.envrc
+
+# Local credentials and private keys
+.vercel/
+.aws/
+.ssh/
+.npmrc
+.netrc
+_netrc
+.git-credentials
+secrets/
+.secrets/
+secrets.*
+credentials.*
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*api-key*.*
+*api_key*.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+
+# Dependencies, generated output and local files
+node_modules/
+coverage/
+dist/
+.cache/
+*.log
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+/github-upload/

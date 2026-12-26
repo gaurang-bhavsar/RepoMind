@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RepoMind · Architecture explorer</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <strong
+        ><svg width="34" height="34" viewBox="0 0 36 36">
+          <rect width="36" height="36" rx="10" fill="#a1f4ce" />
+          <path
+            d="M9 11l9-5 9 5-9 5zM9 17l9 5 9-5M9 23l9 5 9-5"
+            fill="none"
+            stroke="#102c27"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          /></svg
+        >RepoMind</strong
+      >
+      <form id="load">
+        <input
+          aria-label="GitHub repository"
+          required
+          placeholder="github.com/owner/repository"
+          id="repo"
+        /><button>Map repository ↗</button>
+      </form>
+      <button id="demo">Load demo</button>
+    </header>
+    <main>
+      <div class="row">
+        <div>
+          <small id="label"></small>
+          <h1 id="title"></h1>
+        </div>
+        <button id="download">↓ Export guide</button>
+      </div>
+      <div id="msg" role="status"></div>
+      <nav id="nav"></nav>
+      <div class="grid">
+        <section>
+          <div class="row bar">
+            <input
+              id="search"
+              placeholder="⌕   Find files, symbols or code"
+              aria-label="Search code"
+            />
+            <div id="controls">
+              <button id="minus">−</button><button id="fit">Fit</button
+              ><button id="plus">+</button>
+            </div>
+          </div>
+          <div id="view"></div>
+          <footer id="legend"></footer>
+        </section>
+        <aside>
+          <div id="inspect"></div>
+          <div class="ai">
+            <h3>✧ Ask RepoMind</h3>
+            <form id="ask">
+              <textarea
+                id="q"
+                required
+                maxlength="850"
+                placeholder="Where does an order get saved?"
+              ></textarea
+              ><button>Ask AI ↗</button>
+            </form>
+            <div id="suggest"></div>
+            <p>AI sends indexed source excerpts to Gemini.</p>
+            <div id="answer" role="status"></div>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
